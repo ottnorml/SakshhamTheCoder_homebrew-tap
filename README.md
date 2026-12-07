@@ -13,12 +13,15 @@ This tap provides [adbt](https://github.com/SakshhamTheCoder/adbt), a keyboard-d
 brew install --cask SakshhamTheCoder/tap/adbt
 ```
 
-Alternatively, add the tap first:
+The fully qualified installation trusts only the named cask. Alternatively, add the tap and explicitly trust the cask before installing by its short name:
 
 ```sh
 brew tap SakshhamTheCoder/tap
+brew trust --cask SakshhamTheCoder/tap/adbt
 brew install --cask adbt
 ```
+
+See [Homebrew Tap Trust](https://docs.brew.sh/Tap-Trust) for details. Trusting the entire tap is not required.
 
 If ADB is not already installed, follow the [installation documentation](https://adbt-tui.vercel.app/docs/installation).
 
